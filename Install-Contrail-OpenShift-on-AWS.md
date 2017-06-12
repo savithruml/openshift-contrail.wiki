@@ -1,4 +1,4 @@
-# RedHat Openshift Origin with Juiper Contrail Networking
+# RedHat Openshift Origin with Juniper Contrail Networking
 
 ## LAUNCH INSTANCES ON AWS
 
@@ -20,7 +20,7 @@
         FLAVOR:     t2.xlarge
         DISK:       250 GB
 
-*NOTE:* Make sure to launch the instances in the same subnet & auto assign public IP 
+**NOTE:** Make sure to launch the instances in the same subnet & auto assign public IP
 
 
 
