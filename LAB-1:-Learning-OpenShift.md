@@ -10,13 +10,13 @@
 
 * Provide a _name, display name_ & click **create**
 
-* Click on **Add to Project**, select **Javascript** under _Browse Catalog_ & select **Node.js + MongoDB (Persistent)**
+* Click on **Add to Project**, select **Python** under _Browse Catalog_ & select **Django + PostgreSQL (Persistent)**
 
-* Login to Github, & fork `https://github.com/openshift/django-ex`. You must now have your own **nodejs-ex** repository. Copy the **URL**
+* Login to Github, & fork `https://github.com/openshift/django-ex`. You must now have your own **django-ex** repository. Copy the **URL**
 
 * Now copy the URL `https://github.com/<your-github-username>/django-ex` & go back to OpenShift
 
-* In the window `My-Project > Add to Project > Catalog > Node.js + MongoDB (Persistent)` add your github URL to the `Git Repository URL` field. Click **Create**
+* In the window `My-Project > Add to Project > Catalog > Django + PostgreSQL (Persistent)` add your github URL to the `Git Repository URL` field. Click **Create**
 
 * In the next window, you will be given instructions to download the OpenShift client & also to create your first project. There is also a **URL** under `Making code changes` block. Save this **URL**
 
