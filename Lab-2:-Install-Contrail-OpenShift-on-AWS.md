@@ -72,6 +72,11 @@
     
          PACKAGE: contrail-ansible-4.0.0.0-20.tar.gz                 (Ubuntu 14.04)
          IMAGES:  contrail-kubernetes-docker-images_4.0.0.0-20.tgz   (Ubuntu 14.04)
+    
+         Download from http://10.84.5.120/github-build/R4.0/20/ubuntu-14-04/mitaka/artifacts_extra/contrail-ansible-4.0.0.0-20.tar.gz
+
+         Download from http://10.84.5.120/github-build/R4.0/20/ubuntu-14-04/mitaka/artifacts/contrail-kubernetes-docker-images_4.0.0.0-20.tgz
+
 
     (ansible-node)# cd /root
     (ansible-node)# mkdir contrail-ansible && cd contrail-ansible
