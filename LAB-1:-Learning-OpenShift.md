@@ -1,4 +1,4 @@
-# RedHat Openshift Origin - Lab
+# RedHat Openshift Origin
 
 * [Sign up](https://manage.openshift.com/) for OpenShift online
 
