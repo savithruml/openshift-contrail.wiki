@@ -35,7 +35,7 @@ This guide will demonstrate,
 
 * Login to Github<br /><br />Fork `https://github.com/openshift/django-ex`<br /><br />You must now have your own **django-ex** repository (`https://github.com/<your-github-username>/django-ex`)
 
-* Now copy the **URL** `https://github.com/<your-github-username>/django-ex` & go back to OpenShift UI
+* Copy the **URL** `https://github.com/<your-github-username>/django-ex` & go back to OpenShift UI
 
 * In the window **My-Project > Add to Project > Catalog > Django + PostgreSQL (Persistent)** add your Github **URL** to the **Git Repository URL** field<br /><br />Click **Create**
 <br /><br />![GitHub URL](https://github.com/savithruml/openshift-contrail/blob/master/images/python-django-2.png)
@@ -51,7 +51,7 @@ This guide will demonstrate,
 <br /><br />![Build-app](https://github.com/savithruml/openshift-contrail/blob/master/images/deploy-1.png)
 <br /><br />![app-live](https://github.com/savithruml/openshift-contrail/blob/master/images/app-live-1.png)
 
-* Make some changes to the code either in Github UI or your local machine, & commit the change.<br /><br />For example change the header in<br />`https://github.com/<your-github-uesrname/django-ex/blob/master/welcome/templates/welcome/index.html` `line:214`<br /><br />**Commit** the change
+* Make some changes to the code, either in Github UI or on your local machine<br /><br />For example change the header in<br />`https://github.com/<your-github-username/django-ex/blob/master/welcome/templates/welcome/index.html` `line:214`<br /><br />**Commit** the change
 
       BEFORE:
 
@@ -62,7 +62,7 @@ This guide will demonstrate,
              line 214: <h1>This is my first Django application on OpenShift</h1>
 
 
-* This change should trigger a new build automatically & you should be able to see the application with the changes you made<br /><br />Clicking on the **URL** should open the application with the changes you made
+* This change should trigger a new build automatically<br /><br />Clicking on the **URL** should open the application, which is deployed with the changes you made
 <br /><br />![Build-app-2](https://github.com/savithruml/openshift-contrail/blob/master/images/deploy-2.png)
 <br /><br />![app-live-2](https://github.com/savithruml/openshift-contrail/blob/master/images/app-live-2.png)
 
