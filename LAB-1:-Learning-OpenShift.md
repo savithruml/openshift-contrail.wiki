@@ -1,4 +1,12 @@
-# RedHat Openshift Origin
+# RedHat OpenShift Container Platform
+
+## RESOURCES
+
+   * [OpenShift Blog](http://www.opencontrail.org/red-hat-openshift-container-platform-with-opencontrail-networking/)
+   
+   * [OpenShift-Contrail Demo](https://www.youtube.com/watch?v=_vdwY1ux_gg)
+
+## TRY IT OUT
 
 * [Sign up](https://manage.openshift.com/) for OpenShift online
 
