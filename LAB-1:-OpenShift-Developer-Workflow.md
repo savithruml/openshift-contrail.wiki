@@ -1,4 +1,4 @@
-# RedHat OpenShift Container Platform - Developer WorkFlow
+# RedHat OpenShift Container Platform
 
 ## INTRODUCTION
 
