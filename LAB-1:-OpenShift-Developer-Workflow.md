@@ -21,10 +21,13 @@ This guide will demonstrate,
 * [Sign up](https://github.com) for a GitHub account if you don't have one
 
 * Login to OpenShift online & click **Open Web Console**
+<br /><br />![Web Console](https://github.com/savithruml/openshift-contrail/blob/master/images/login-to-console.png)
 
-* Click **New Project** <br />[New Project]
+* Click **New Project** 
+<br /><br />![New Project](https://github.com/savithruml/openshift-contrail/blob/master/images/new-project.png)
 
-* Provide a _name, display name_ & click **create**
+* Provide a unique _name, display name_ & click **Create**
+<br /><br />![Project Info](https://github.com/savithruml/openshift-contrail/blob/master/images/project-info.png)
 
 * Click on **Add to Project**, select **Python** under _Browse Catalog_ & select **Django + PostgreSQL (Persistent)**
 
