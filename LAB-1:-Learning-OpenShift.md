@@ -1,4 +1,12 @@
-# RedHat OpenShift Container Platform
+# RedHat OpenShift Container Platform - Developer WorkFlow
+
+## INTRODUCTION
+
+This guide will demonstrate,
+
+* How to create a new project in OpenShift
+* Launch your first application
+* Learn how to trigger new builds/images when you make your first Github commit
 
 ## RESOURCES
 
