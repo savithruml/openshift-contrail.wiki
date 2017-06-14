@@ -30,12 +30,16 @@ This guide will demonstrate,
 <br /><br />![Project Info](https://github.com/savithruml/openshift-contrail/blob/master/images/project-info.png)
 
 * Click on **Add to Project**, select **Python** under _Browse Catalog_ & select **Django + PostgreSQL (Persistent)**
+<br /><br />![Add to project](https://github.com/savithruml/openshift-contrail/blob/master/images/catalog.png)
+<br /><br />![Python Django](https://github.com/savithruml/openshift-contrail/blob/master/images/python-django-1.png)
 
-* Login to Github, & fork `https://github.com/openshift/django-ex`. You must now have your own **django-ex** repository. Copy the **URL**
+* Login to Github, & fork `https://github.com/openshift/django-ex`. You must now have your own **django-ex** repository (Like https://github.com/<your-github-username>/django-ex). Copy this **URL**
+<br /><br />![Fork](https://github.com/savithruml/openshift-contrail/blob/master/images/fork-github.png)
 
 * Now copy the URL `https://github.com/<your-github-username>/django-ex` & go back to OpenShift
 
 * In the window `My-Project > Add to Project > Catalog > Django + PostgreSQL (Persistent)` add your github URL to the `Git Repository URL` field. Click **Create**
+<br /><br />![GitHub URL](https://github.com/savithruml/openshift-contrail/blob/master/images/python-django-2.png)
 
 * In the next window, you will be given instructions to download the OpenShift client & also to create your first project. There is also a **URL** under `Making code changes` block. Save this **URL**
 
