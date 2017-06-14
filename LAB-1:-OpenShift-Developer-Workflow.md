@@ -50,7 +50,7 @@ This guide will demonstrate,
 <br /><br />![Build-app](https://github.com/savithruml/openshift-contrail/blob/master/images/deploy-1.png)
 <br /><br />![app-live](https://github.com/savithruml/openshift-contrail/blob/master/images/app-live-1.png)
 
-* Make some changes to the code either in Github UI or your local machine, & commit the change. For example change the banner in `https://github.com/<your-github-uesrname/django-ex/blob/master/welcome/templates/welcome/index.html` `line:214`
+* Make some changes to the code either in Github UI or your local machine, & commit the change.<br /> For example change the header in `https://github.com/<your-github-uesrname/django-ex/blob/master/welcome/templates/welcome/index.html` `line:214`
 
       BEFORE:
 
