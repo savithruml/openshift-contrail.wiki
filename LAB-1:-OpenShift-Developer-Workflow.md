@@ -22,7 +22,7 @@ This guide will demonstrate,
 
 * Login to OpenShift online & click **Open Web Console**
 
-* Click **New Project**
+* Click **New Project** <br />[New Project]
 
 * Provide a _name, display name_ & click **create**
 
