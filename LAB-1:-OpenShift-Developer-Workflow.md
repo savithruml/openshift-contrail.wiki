@@ -35,22 +35,23 @@ This guide will demonstrate,
 
 * Login to Github<br /><br />Fork `https://github.com/openshift/django-ex`<br /><br />You must now have your own **django-ex** repository (`https://github.com/<your-github-username>/django-ex`)
 
-* Now copy the URL `https://github.com/<your-github-username>/django-ex` & go back to OpenShift UI
+* Now copy the **URL** `https://github.com/<your-github-username>/django-ex` & go back to OpenShift UI
 
-* In the window **My-Project > Add to Project > Catalog > Django + PostgreSQL (Persistent)** add your Github URL to the **Git Repository URL** field<br /><br />Click **Create**
+* In the window **My-Project > Add to Project > Catalog > Django + PostgreSQL (Persistent)** add your Github **URL** to the **Git Repository URL** field<br /><br />Click **Create**
 <br /><br />![GitHub URL](https://github.com/savithruml/openshift-contrail/blob/master/images/python-django-2.png)
 
 * In the next window, you will be given instructions to download the OpenShift client & also to create your first project. There is also a **URL** under **Making code changes** block<br /><br />Save this **URL**
 <br /><br />![Continue](https://github.com/savithruml/openshift-contrail/blob/master/images/launch-app.png)
 
-* Go to `https://github.com/<your-github-username>/django-ex/settings/hooks`<br /><br />Paste the URL you saved from the previous step into the **Payload URL** field<br />Change **Content-type** to **application/json**<br /><br />Click **Add Webhook**
-<br /><br />![Webhook](https://github.com/savithruml/openshift-contrail/blob/master/images/webhook.png)
+* Go to `https://github.com/<your-github-username>/django-ex/settings/hooks`<br /><br />Paste the **URL** you saved from the previous step into the **Payload URL** field<br />Change **Content-type** to **application/json**<br /><br />Click **Add Webhook**
+<br /><br />![Webhook-1](https://github.com/savithruml/openshift-contrail/blob/master/images/webhook.png)
+<br /><br />![Webhook-2](https://github.com/savithruml/openshift-contrail/blob/master/images/webhooks-2.png)
 
-* A build should've been started by now. After the build has completed, you will find a URL in the **Overview** tab in OpenShift UI<br /><br />Clicking the URL should open your **django web application**
+* A build should've been started by now. After the build has completed, you will find a **URL** in the **Overview** tab in OpenShift UI<br /><br />Clicking the **URL** should open your **django web application**
 <br /><br />![Build-app](https://github.com/savithruml/openshift-contrail/blob/master/images/deploy-1.png)
 <br /><br />![app-live](https://github.com/savithruml/openshift-contrail/blob/master/images/app-live-1.png)
 
-* Make some changes to the code either in Github UI or your local machine, & commit the change.<br /><br />For example change the header in<br />`https://github.com/<your-github-uesrname/django-ex/blob/master/welcome/templates/welcome/index.html` `line:214`
+* Make some changes to the code either in Github UI or your local machine, & commit the change.<br /><br />For example change the header in<br />`https://github.com/<your-github-uesrname/django-ex/blob/master/welcome/templates/welcome/index.html` `line:214`<br /><br />**Commit** the change
 
       BEFORE:
 
@@ -60,8 +61,9 @@ This guide will demonstrate,
 
              line 214: <h1>This is my first Django application on OpenShift</h1>
 
-<br />**Commit** the changes
 
+* This change should trigger a new build automatically & you should be able to see the application with the changes you made<br /><br />Clicking on the **URL** should open the application with the changes you made
+<br /><br />![Build-app-2](https://github.com/savithruml/openshift-contrail/blob/master/images/deploy-2.png)
+<br /><br />![app-live-2](https://github.com/savithruml/openshift-contrail/blob/master/images/app-live-2.png)
 
-* This change should trigger a new build automatically & you should be able to see the application with the changes you made
     
