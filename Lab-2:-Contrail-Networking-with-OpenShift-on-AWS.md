@@ -31,7 +31,7 @@
     
     (all-nodes)# sudo su
     (all-nodes)# passwd
-    (all-nodes)# sed -e 's/#PermitRootLogin yes/PermitRootLogin yes/g' -e 's/PasswordAuthentication no/PasswordAuthentication                  yes/g' /etc/ssh/sshd_config 
+    (all-nodes)# sed -i -e 's/#PermitRootLogin yes/PermitRootLogin yes/g' -e 's/PasswordAuthentication no/PasswordAuthentication                  yes/g' /etc/ssh/sshd_config 
     (all-nodes)# service sshd restart
     (all-nodes)# yum install git epel-release -y
     (all-nodes)# logout
