@@ -59,7 +59,7 @@ This guide will demonstrate,
 
       AFTER:
 
-             line 214: <h1>This is my first Django application on OpenShift</h1>
+             line 214: <h1>This is my 1st Django application on OpenShift</h1>
 
 
 * This change should trigger a new build automatically<br /><br />Clicking on the **URL** should open the application, which is deployed with the changes you made
