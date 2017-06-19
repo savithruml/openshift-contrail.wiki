@@ -63,6 +63,7 @@
          Populate /root/openshift-ansible/inventory/byo/ose-install with all hosts (master & slave) information
 
     (ansible-node)# cd /root/openshift-ansible
+    (ansible-node)# ansible-playbook -i inventory/byo/ose-install inventory/byo/ose-prerequisites.yml
     (ansible-node)# ansible-playbook -i inventory/byo/ose-install playbooks/byo/openshift_facts.yml
     (ansible-node)# ansible-playbook -i inventory/byo/ose-install playbooks/byo/config.yml
 
