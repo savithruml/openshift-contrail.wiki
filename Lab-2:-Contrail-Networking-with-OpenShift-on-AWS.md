@@ -33,7 +33,8 @@
     (all-nodes)# passwd
     (all-nodes)# sed -i -e 's/#PermitRootLogin yes/PermitRootLogin yes/g' -e 's/PasswordAuthentication no/PasswordAuthentication yes/g' /etc/ssh/sshd_config 
     (all-nodes)# service sshd restart
-    (all-nodes)# yum install git epel-release -y
+    (all-nodes)# yum install git epel-release vim -y
+    (all-nodes)# yum update -y
     (all-nodes)# logout
     
     Logout & login as root user
@@ -57,8 +58,8 @@
     (ansible-node)# git clone https://github.com/savithruml/openshift-contrail
     (ansible-node)# git clone https://github.com/openshift/openshift-ansible
 
-    (ansible-node)# yes | cp /root/openshift-contrail/openshift/install-files/ose-install openshift-ansible/inventory/byo
-    (ansible-node)# yes | cp /root/openshift-contrail/openshift/install-files/ose-prerequisites.yml openshift-ansible/inventory/byo
+    (ansible-node)# cp /root/openshift-contrail/openshift/install-files/ose-install openshift-ansible/inventory/byo
+    (ansible-node)# cp /root/openshift-contrail/openshift/install-files/ose-prerequisites.yml openshift-ansible/inventory/byo
     
          Populate /root/openshift-ansible/inventory/byo/ose-install with all hosts (master & slave) information
 
