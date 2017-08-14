@@ -149,16 +149,14 @@
          (master-node)# htpasswd /etc/origin/master/htpasswd admin
          (master-node)# oc login -u admin
 
-    Enable Images to Run with USER in the Dockerfile
+    Enable Images to Run with USER in the Dockerfile & edit the restricted SCC:
 
-         1. Edit the restricted SCC:
+         (master-node)# oc edit scc restricted
 
-              (master-node)# oc edit scc restricted
+    Change the runAsUser.Type strategy to RunAsAny.
 
-            Change the runAsUser.Type strategy to RunAsAny.
-
-              runAsUser:
-               type: RunAsAny
+         runAsUser:
+          type: RunAsAny
 
 
          
