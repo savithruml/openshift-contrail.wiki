@@ -8,7 +8,7 @@
 
 ## Architecture
 
-![Architecture](screenshots/nested-k8s-contrail.png)
+![Architecture](https://github.com/savithruml/nested-mode-contrail-networking/tree/master/screenshots/nested-k8s-contrail.png)
 
 ## Getting started
 
@@ -96,28 +96,28 @@
       
 * Open browser & navigate to _http://nested-slave-ip:9090_
 
-     ![browser](screenshots/k8s-dashboard.png)
+     ![browser](https://github.com/savithruml/nested-mode-contrail-networking/tree/master/screenshots/k8s-dashboard.png)
       
 * Launch a pod (container) in the public virtual-network
 
       (overcloud-nested-master)# kubectl create -f /root/custom-app.yml
       (overcloud-nested-master)# kubectl get pods
 
-     ![k8s-pod-dashboard](screenshots/k8s-pod-dashboard.png)
+     ![k8s-pod-dashboard](https://github.com/savithruml/nested-mode-contrail-networking/tree/master/screenshots/k8s-pod-dashboard.png)
       
 * Once the pod is up, launch a virtual-machine (OpenStack Horizon) in the public virtual-network
 
-     ![openstack-vm-dashboard](screenshots/openstack-vm-dashboard.png)
+     ![openstack-vm-dashboard](https://github.com/savithruml/nested-mode-contrail-networking/tree/master/screenshots/openstack-vm-dashboard.png)
 
   **NOTE**: Edit _default_ security-group to allow ICMP traffic 
 
-     ![openstack-security-groups](screenshots/edit-security-groups.png)
+     ![openstack-security-groups](https://github.com/savithruml/nested-mode-contrail-networking/tree/master/screenshots/edit-security-groups.png)
 
 * Once the virtual-machine is up, ping the virtual-machine from the pod
 
       (overcloud-nested-master)# kubectl exec -it custom-app ping <VM-IP>      
 
-     ![ping-vm-from-pod](screenshots/ping-vm-from-pod.png)
+     ![ping-vm-from-pod](https://github.com/savithruml/nested-mode-contrail-networking/tree/master/screenshots/ping-vm-from-pod.png)
 
 #### NESTED OPENSHIFT
 
