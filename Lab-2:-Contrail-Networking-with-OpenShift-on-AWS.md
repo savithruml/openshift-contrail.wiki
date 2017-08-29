@@ -140,8 +140,8 @@
                
                Restart contrail-kube-manager service
                
-               (contrail-kube-manager)# supervisorctl -s unix:///var/run/supervisord_kubernetes.sock supervisor restart all
-               (contrail-kube-manager)# supervisorctl -s unix:///var/run/supervisord_kubernetes.sock supervisor status
+               (contrail-kube-manager)# supervisorctl -s unix:///var/run/supervisord_kubernetes.sock restart all
+               (contrail-kube-manager)# supervisorctl -s unix:///var/run/supervisord_kubernetes.sock status
                (contrail-kube-manager)# exit
   
     Create a password for admin user to login to the UI
