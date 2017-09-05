@@ -1,6 +1,6 @@
 # OpenShift Enterprise 3.6 
 
-## Install OpenShift
+## Host Registration
 
 * Register all nodes in cluster using Red Hat Subscription Manager (RHSM)
       
@@ -8,20 +8,44 @@
 
 * List the available subscriptions
 
-subscription-manager list --available --matches '*OpenShift*'
-* subscription-manager attach --pool=<pool-ID>
-subscription-manager repos --disable="*"
+       (all-nodes)# subscription-manager list --available --matches '*OpenShift*'
 
-subscription-manager repos \
-    --enable="rhel-7-server-rpms" \
-    --enable="rhel-7-server-extras-rpms" \
-    --enable="rhel-7-server-ose-3.6-rpms" \
-    --enable="rhel-7-fast-datapath-rpms"
+* From the previous command, find the pool ID for OpenShift Container Platform subscription & attach it
 
-yum install wget git net-tools bind-utils iptables-services bridge-utils bash-completion kexec-tools sos psacct -y
-yum update -y
-yum install atomic-openshift-utils -y
-yum install atomic-openshift-excluder atomic-openshift-docker-excluder -y
-atomic-openshift-excluder unexclude -y
+       (all-nodes)# subscription-manager attach --pool=<pool-ID>
 
+* Disable all yum respositories
+
+       (all-nodes)# subscription-manager repos --disable="*"
+
+* Enable only the repositories required by OpenShift Container Platform 3.6
+
+       (all-nodes)# subscription-manager repos \
+                       --enable="rhel-7-server-rpms" \
+                       --enable="rhel-7-server-extras-rpms" \
+                       --enable="rhel-7-server-ose-3.6-rpms" \
+                       --enable="rhel-7-fast-datapath-rpms"
+
+
+## Installing Base packages
+
+* Install the base packages
+
+       (all-nodes)# yum install wget git net-tools bind-utils iptables-services bridge-utils bash-completion kexec-tools sos psacct -y
+
+* Update the system to the latest packages
+
+       (all-nodes)# yum update -y
+
+* Install the following package, which provides OpenShift Container Platform utilities
+
+       (all-nodes)# yum install atomic-openshift-utils -y
+
+* Install atomic-openshift and docker packages
+
+       (all-nodes)# yum install atomic-openshift-excluder atomic-openshift-docker-excluder -y
+
+* Remove the atomic-openshift packages from the list for the duration of the installation 
+
+       (all-nodes)# atomic-openshift-excluder unexclude -y
 
