@@ -87,6 +87,38 @@
 
        (ansible-node)# cd /root
        (ansible-node)# git clone https://github.com/openshift/openshift-ansible
+       (ansible-node)# git clone https://github.com/savithruml/openshift-contrail
 
-* 
+* Copy the install files
 
+       (ansible-node)# cp /root/openshift-contrail/openshift/install-files/all-in-one/ose-install openshift-ansible/inventory/byo
+       (ansible-node)# cp /root/openshift-contrail/openshift/install-files/all-in-one/ose-prerequisites.yml openshift-ansible/inventory/byo
+    
+* Populate the install file with Contrail related information [Example](https://github.com/savithruml/openshift-contrail/blob/master/openshift/install-files/all-in-one/ose-install)
+
+       (ansible-node)# vi /root/openshift-ansible/inventory/byo/ose-install
+
+                      [OSEv3:vars]
+                      ...
+                      deployment_type=openshift-enterprise
+                      openshift_release=v3.6
+                      openshift_use_openshift_sdn=false
+                      os_sdn_network_plugin_name='cni'
+                      openshift_use_contrail=true
+                      os_release=ubuntu14.04
+                      contrail_version=4.0.1.0-28
+                      vrouter_physical_interface=eno1
+                      contrail_docker_images_path=/root
+                      ...
+
+* Run the ansible-playbook. This will install OpenShift Container Platform with Contrail Networking
+
+       (ansible-node)# cd /root/openshift-ansible
+       (ansible-node)# ansible-playbook -i inventory/byo/ose-install inventory/byo/ose-prerequisites.yml
+       (ansible-node)# ansible-playbook -i inventory/byo/ose-install playbooks/byo/openshift_facts.yml
+       (ansible-node)# ansible-playbook -i inventory/byo/ose-install playbooks/byo/config.yml
+
+* Verify Contrail SDN came up fine
+
+       (master)# oc get ds -n kube-system
+       (master)# oc get pods -n kube-system
