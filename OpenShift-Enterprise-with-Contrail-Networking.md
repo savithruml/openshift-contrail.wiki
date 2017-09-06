@@ -101,7 +101,9 @@
        (ansible-node)# cp /root/openshift-contrail/openshift/install-files/all-in-one/ose-install openshift-ansible/inventory/byo
        (ansible-node)# cp /root/openshift-contrail/openshift/install-files/all-in-one/ose-prerequisites.yml openshift-ansible/inventory/byo
     
-* Populate the install file with Contrail related information [Example](https://github.com/savithruml/openshift-contrail/blob/master/openshift/install-files/all-in-one/ose-install)
+* Populate the install file with Contrail related information
+
+   [Example](https://github.com/savithruml/openshift-contrail/blob/master/openshift/install-files/all-in-one/ose-install) here
 
        (ansible-node)# vi /root/openshift-ansible/inventory/byo/ose-install
 
