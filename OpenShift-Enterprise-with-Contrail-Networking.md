@@ -86,7 +86,7 @@
 
      IMAGES:  contrail-kubernetes-docker-images_4.0.1.0-28.tgz   (Ubuntu 14.04)
 
-     Download from http://10.84.5.120/github-build/R4.0/28/ubuntu-14-04/mitaka/artifacts/contrail-kubernetes-docker-images_4.0.1.0-28.tgz
+     Download from [here](http://10.84.5.120/github-build/R4.0/28/ubuntu-14-04/mitaka/artifacts/contrail-kubernetes-docker-images_4.0.1.0-28.tgz)
 
        (all-nodes)# wget http://10.84.5.120/github-build/R4.0/28/ubuntu-14-04/mitaka/artifacts/contrail-kubernetes-docker-images_4.0.1.0-28.tgz -P /root
        
