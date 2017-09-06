@@ -76,7 +76,7 @@
 
 * Enable passwordless SSH access
 
-       (ansible-node)# ssh-keygen –t rsa
+       (ansible-node)# ssh-keygen -t rsa
        (ansible-node)# ssh-copy-id root@<master>
        (ansible-node)# ssh-copy-id root@<slave>
 
