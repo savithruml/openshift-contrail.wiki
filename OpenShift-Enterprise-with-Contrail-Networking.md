@@ -86,9 +86,9 @@
 
      IMAGES:  contrail-kubernetes-docker-images_4.0.1.0-28.tgz   (Ubuntu 14.04)
 
-     Download from [here](http://10.84.5.120/github-build/R4.0/28/ubuntu-14-04/mitaka/artifacts/contrail-kubernetes-docker-images_4.0.1.0-28.tgz)
+     Download from [here](http://10.84.5.120/cs-build/jenkins-jobs/CB-R4.0-redhat70-newton/builds/44/archive/packages/contrail-kubernetes-docker_4.0.1.0-44_readhat7.tgz)
 
-       (all-nodes)# wget http://10.84.5.120/github-build/R4.0/28/ubuntu-14-04/mitaka/artifacts/contrail-kubernetes-docker-images_4.0.1.0-28.tgz -P /root
+       (all-nodes)# wget http://10.84.5.120/cs-build/jenkins-jobs/CB-R4.0-redhat70-newton/builds/44/archive/packages/contrail-kubernetes-docker_4.0.1.0-44_readhat7.tgz -P /root && tar -xvzf contrail-kubernetes-docker_4.0.1.0-44_readhat7.tgz
        
 * Clone OpenShift-Ansible repo
 
@@ -114,8 +114,8 @@
               openshift_use_openshift_sdn=false
               os_sdn_network_plugin_name='cni'
               openshift_use_contrail=true
-              os_release=ubuntu14.04
-              contrail_version=4.0.1.0-28
+              os_release=redhat7
+              contrail_version=4.0.1.0-44
               vrouter_physical_interface=eno1
               contrail_docker_images_path=/root
               ...
