@@ -49,3 +49,20 @@
 
        (all-nodes)# atomic-openshift-excluder unexclude -y
 
+* Enforce SELinux security policy
+
+       (all-nodes)# vi /etc/selinux/config
+
+                 SELINUX=enforcing
+
+* Add a static entry for master/slaves in /etc/hosts
+
+       (all-nodes)# vi /etc/hosts
+                 
+                 10.87.64.149 master.test.net master
+                 10.87.64.150 slave.test.net  slave
+
+* Add
+
+## Install OpenShift with Contrail Networking
+
