@@ -49,6 +49,16 @@
 
        (all-nodes)# atomic-openshift-excluder unexclude -y
 
+* Enable SSH access for root user 
+
+       (all-nodes)# sudo su
+       (all-nodes)# passwd
+       (all-nodes)# sed -i -e 's/#PermitRootLogin yes/PermitRootLogin yes/g' -e 's/PasswordAuthentication no/PasswordAuthentication yes/g' /etc/ssh/sshd_config 
+       (all-nodes)# service sshd restart
+       (all-nodes)# logout
+    
+       Logout & login as root user
+
 * Enforce SELinux security policy
 
        (all-nodes)# vi /etc/selinux/config
@@ -57,12 +67,22 @@
 
 * Add a static entry for master/slaves in /etc/hosts
 
-       (all-nodes)# vi /etc/hosts
+       (ansible-node)# vi /etc/hosts
                  
                  10.87.64.149 master.test.net master
                  10.87.64.150 slave.test.net  slave
 
-* Add
+       (ansible-node)# ping master
+       (ansible-node)# ping slave
+
+* Enable passwordless SSH access
+
+       (ansible-node)# ssh-keygen –t rsa
+       (ansible-node)# ssh-copy-id root@<master>
+       (ansible-node)# ssh-copy-id root@<slave>
 
 ## Install OpenShift with Contrail Networking
+       (ansible-node)# cd /root
+       (ansible-node)# git clone https://github.com/openshift/openshift-ansible
+
 
