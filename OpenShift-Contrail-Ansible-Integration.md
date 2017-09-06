@@ -82,7 +82,11 @@
        (ansible-node)# ssh-copy-id root@<slave>
 
 ## Install OpenShift with Contrail Networking
+
+* Clone OpenShift-Ansible repo
+
        (ansible-node)# cd /root
        (ansible-node)# git clone https://github.com/openshift/openshift-ansible
 
+* 
 
