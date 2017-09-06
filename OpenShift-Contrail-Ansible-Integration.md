@@ -63,14 +63,14 @@
 
        (all-nodes)# vi /etc/selinux/config
 
-                 SELINUX=enforcing
+                        SELINUX=enforcing
 
 * Add a static entry for master/slaves in /etc/hosts
 
        (ansible-node)# vi /etc/hosts
                  
-                 10.87.64.149 master.test.net master
-                 10.87.64.150 slave.test.net  slave
+                        10.87.64.149 master.test.net master
+                        10.87.64.150 slave.test.net  slave
 
        (ansible-node)# ping master
        (ansible-node)# ping slave
