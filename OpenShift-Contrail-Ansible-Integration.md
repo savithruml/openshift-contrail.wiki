@@ -63,14 +63,14 @@
 
        (all-nodes)# vi /etc/selinux/config
 
-                        SELINUX=enforcing
+              SELINUX=enforcing
 
 * Add a static entry for master/slaves in /etc/hosts
 
        (ansible-node)# vi /etc/hosts
                  
-                        10.87.64.149 master.test.net master
-                        10.87.64.150 slave.test.net  slave
+              10.84.18.1 master.test.net master
+              10.84.18.2 slave.test.net  slave
 
        (ansible-node)# ping master
        (ansible-node)# ping slave
@@ -83,6 +83,14 @@
 
 ## Install OpenShift with Contrail Networking
 
+* Download Contrail-Docker images 
+
+     IMAGES:  contrail-kubernetes-docker-images_4.0.1.0-28.tgz   (Ubuntu 14.04)
+
+     Download from http://10.84.5.120/github-build/R4.0/28/ubuntu-14-04/mitaka/artifacts/contrail-kubernetes-docker-images_4.0.1.0-28.tgz
+
+       (all-nodes)# wget http://10.84.5.120/github-build/R4.0/28/ubuntu-14-04/mitaka/artifacts/contrail-kubernetes-docker-images_4.0.1.0-28.tgz -P /root
+       
 * Clone OpenShift-Ansible repo
 
        (ansible-node)# cd /root
@@ -98,18 +106,18 @@
 
        (ansible-node)# vi /root/openshift-ansible/inventory/byo/ose-install
 
-                      [OSEv3:vars]
-                      ...
-                      deployment_type=openshift-enterprise
-                      openshift_release=v3.6
-                      openshift_use_openshift_sdn=false
-                      os_sdn_network_plugin_name='cni'
-                      openshift_use_contrail=true
-                      os_release=ubuntu14.04
-                      contrail_version=4.0.1.0-28
-                      vrouter_physical_interface=eno1
-                      contrail_docker_images_path=/root
-                      ...
+              [OSEv3:vars]
+              ...
+              deployment_type=openshift-enterprise
+              openshift_release=v3.6
+              openshift_use_openshift_sdn=false
+              os_sdn_network_plugin_name='cni'
+              openshift_use_contrail=true
+              os_release=ubuntu14.04
+              contrail_version=4.0.1.0-28
+              vrouter_physical_interface=eno1
+              contrail_docker_images_path=/root
+              ...
 
 * Run the ansible-playbook. This will install OpenShift Container Platform with Contrail Networking
 
