@@ -158,6 +158,15 @@
          runAsUser:
           type: RunAsAny
 
+## VERIFY
+
+    Check if you can open & login to Contrail & OpenShift Web-UI
+
+         Contrail: https://<master-node-ip>:8143
+
+         OpenShift: https://<master-node-ip>:8443
+
+
 
          
  
