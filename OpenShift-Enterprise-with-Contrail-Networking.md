@@ -32,8 +32,6 @@
 
        (all-nodes)# yum install wget git net-tools bind-utils iptables-services bridge-utils bash-completion kexec-tools sos psacct -y
        (all-nodes)# wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm && rpm -ivh epel-release-latest-7.noarch.rpm
-       (all-nodes)# yum update -y
-
 
 * Update the system to the latest packages
 
