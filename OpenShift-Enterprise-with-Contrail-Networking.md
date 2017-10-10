@@ -31,6 +31,9 @@
 * Install the base packages
 
        (all-nodes)# yum install wget git net-tools bind-utils iptables-services bridge-utils bash-completion kexec-tools sos psacct -y
+       (all-nodes)# wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm && rpm -ivh epel-release-latest-7.noarch.rpm
+       (all-nodes)# yum update -y
+
 
 * Update the system to the latest packages
 
@@ -47,9 +50,7 @@
 * Remove the atomic-openshift packages from the list for the duration of the installation 
 
        (all-nodes)# atomic-openshift-excluder unexclude -y
-       (all-nodes)# wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm && rpm -ivh epel-release-latest-7.noarch.rpm
-       (all-nodes)# yum update -y
-
+       
 * Enable SSH access for root user 
 
        (all-nodes)# sudo su
