@@ -47,6 +47,8 @@
 * Remove the atomic-openshift packages from the list for the duration of the installation 
 
        (all-nodes)# atomic-openshift-excluder unexclude -y
+       (all-nodes)# wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm && rpm -ivh epel-release-latest-7.noarch.rpm
+       (all-nodes)# yum update -y
 
 * Enable SSH access for root user 
 
