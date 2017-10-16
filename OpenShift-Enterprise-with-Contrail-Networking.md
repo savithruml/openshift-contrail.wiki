@@ -85,11 +85,11 @@
 
 * Download Contrail-Docker images 
 
-     IMAGES:  contrail-kubernetes-docker-images_4.0.1.0-28.tgz   (Ubuntu 14.04)
+     IMAGES:  contrail-kubernetes-docker_4.0.2.0-34_redhat7.tgz   (Red Hat Enterprise Linux 7.X)
 
-     Download from [here](http://10.84.5.120/cs-build/jenkins-jobs/CB-R4.0-redhat70-newton/builds/44/archive/packages/contrail-kubernetes-docker_4.0.1.0-44_readhat7.tgz)
+     Download from [here](http://10.84.5.120/github-build/R4.0/34/redhat70/ocata/artifacts/contrail-kubernetes-docker_4.0.2.0-34_redhat7.tgz)
 
-       (all-nodes)# wget http://10.84.5.120/cs-build/jenkins-jobs/CB-R4.0-redhat70-newton/builds/44/archive/packages/contrail-kubernetes-docker_4.0.1.0-44_readhat7.tgz -P /root/docker_images && cd /root/docker_images && tar -xvzf contrail-kubernetes-docker_4.0.1.0-44_readhat7.tgz
+       (all-nodes)# wget http://10.84.5.120/github-build/R4.0/34/redhat70/ocata/artifacts/contrail-kubernetes-docker_4.0.2.0-34_redhat7.tgz -P /root/docker_images && cd /root/docker_images && tar -xvzf contrail-kubernetes-docker_4.0.2.0-34_redhat7.tgz
        
 * Clone OpenShift-Ansible repo
 
@@ -110,15 +110,15 @@
 
               [OSEv3:vars]
               ...
-              deployment_type=openshift-enterprise
-              openshift_release=v3.6
-              openshift_use_openshift_sdn=false
               os_sdn_network_plugin_name='cni'
+              openshift_use_openshift_sdn=false
               openshift_use_contrail=true
-              os_release=redhat7
-              contrail_version=4.0.1.0-44
+              contrail_os_release=redhat7
+              contrail_version=4.0.2.0-34
+              analyticsdb_min_diskgb=15
+              configdb_min_diskgb=10
               vrouter_physical_interface=eno1
-              contrail_docker_images_path=/root
+              contrail_docker_images_path=/root/docker_images
               ...
 
 * Run the ansible-playbook. This will install OpenShift Container Platform with Contrail Networking
