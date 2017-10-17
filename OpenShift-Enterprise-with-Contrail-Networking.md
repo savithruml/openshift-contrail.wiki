@@ -28,22 +28,18 @@
 
 ## Installing Base packages
 
-* Install the base packages
+* Install epel
 
-       (all-nodes)# yum install wget git net-tools bind-utils iptables-services bridge-utils bash-completion kexec-tools sos psacct -y
-       (all-nodes)# wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm && rpm -ivh epel-release-latest-7.noarch.rpm
+       (all-nodes)# wget -O /tmp/epel-release-latest-7.noarch.rpm https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm && rpm -ivh /tmp/epel-release-latest-7.noarch.rpm
+yum update -y
 
-* Update the system to the latest packages
+* Update the system to use the latest packages
 
        (all-nodes)# yum update -y
 
 * Install the following package, which provides OpenShift Container Platform utilities
-
-       (all-nodes)# yum install atomic-openshift-utils -y
-
-* Install atomic-openshift and docker packages
-
-       (all-nodes)# yum install atomic-openshift-excluder atomic-openshift-docker-excluder -y
+      
+       (all-nodes)# yum install atomic-openshift-excluder atomic-openshift-utils git -y
 
 * Remove the atomic-openshift packages from the list for the duration of the installation 
 
