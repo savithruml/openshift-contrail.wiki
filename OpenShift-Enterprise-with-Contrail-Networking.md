@@ -31,7 +31,6 @@
 * Install epel
 
        (all-nodes)# wget -O /tmp/epel-release-latest-7.noarch.rpm https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm && rpm -ivh /tmp/epel-release-latest-7.noarch.rpm
-yum update -y
 
 * Update the system to use the latest packages
 
