@@ -89,7 +89,7 @@
 * Clone OpenShift-Ansible repo
 
        (ansible-node)# cd /root
-       (ansible-node)# git clone https://github.com/openshift/openshift-ansible
+       (ansible-node)# git clone https://github.com/savithruml/openshift-ansible
 
 * Copy the install files
 
