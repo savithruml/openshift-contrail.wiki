@@ -62,13 +62,13 @@
 
 * Add a static entry for master/slaves in /etc/hosts
 
-       (ansible-node)# vi /etc/hosts
+       (all-nodes)# vi /etc/hosts
                  
               10.84.18.1 master.test.net master
               10.84.18.2 slave.test.net  slave
 
-       (ansible-node)# ping master
-       (ansible-node)# ping slave
+       (all-nodes)# ping master
+       (all-nodes)# ping slave
 
 * Enable passwordless SSH access
 
