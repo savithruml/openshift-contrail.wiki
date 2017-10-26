@@ -169,25 +169,25 @@
                
                Restart contrail-kube-manager service
                
-         (contrail-kube-manager)# service contrail-kube-manager restart
-         (contrail-kube-manager)# exit
+       (contrail-kube-manager)# service contrail-kube-manager restart
+       (contrail-kube-manager)# exit
   
 *  Create a password for admin user to login to the UI
     
-         (master-node)# htpasswd /etc/origin/master/htpasswd admin
-         (master-node)# oc login -u admin
+       (master-node)# htpasswd /etc/origin/master/htpasswd admin
+       (master-node)# oc login -u admin
 
 *  Enable Images to Run with USER in the Dockerfile & edit the restricted SCC:
 
-         (master-node)# oc edit scc restricted
+       (master-node)# oc edit scc restricted
 
-    Change the runAsUser.Type strategy to RunAsAny.
+         Change the runAsUser.Type strategy to RunAsAny.
 
-         runAsUser:
-          type: RunAsAny
+           runAsUser:
+            type: RunAsAny
 
 * Check if you can open & login to Contrail & OpenShift Web-UI, else flush iptables
 
-         Contrail: https://<master-node-ip>:8143
+       Contrail: https://<master-node-ip>:8143
 
-         OpenShift: https://<master-node-ip>:8443
+       OpenShift: https://<master-node-ip>:8443
