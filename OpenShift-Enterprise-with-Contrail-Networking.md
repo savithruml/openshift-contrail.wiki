@@ -137,23 +137,23 @@
          
        (master-node)# oc create serviceaccount useroot
     
-  Bind the service account to the role
+* Bind the service account to the role
 
        (master-node)# oadm policy add-cluster-role-to-user cluster-reader system:serviceaccount:juniper:useroot
 
-  Add the user to a “privileged” security context constraint
+* Add the user to a “privileged” security context constraint
 
        (master-node)# oadm policy add-scc-to-user privileged system:serviceaccount:juniper:useroot
          
-  Assign cluster-admin role to admin user
+* Assign cluster-admin role to admin user
     
        (master-node)# oadm policy add-cluster-role-to-user cluster-admin admin
 
-  Get a token assigned to a service account
+* Get a token assigned to a service account
          
        (master-node)# oc serviceaccounts get-token useroot
          
-  Copy this token. Login to "Contrail-kube-manager" container & paste this token
+* Copy this token. Login to "Contrail-kube-manager" container & paste this token
     
        (master-node)# oc rsh contrail-kube-manager bash
          
@@ -172,12 +172,12 @@
          (contrail-kube-manager)# service contrail-kube-manager restart
          (contrail-kube-manager)# exit
   
-    Create a password for admin user to login to the UI
+*  Create a password for admin user to login to the UI
     
          (master-node)# htpasswd /etc/origin/master/htpasswd admin
          (master-node)# oc login -u admin
 
-    Enable Images to Run with USER in the Dockerfile & edit the restricted SCC:
+*  Enable Images to Run with USER in the Dockerfile & edit the restricted SCC:
 
          (master-node)# oc edit scc restricted
 
