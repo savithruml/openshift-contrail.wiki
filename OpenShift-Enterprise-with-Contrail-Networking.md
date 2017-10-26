@@ -80,7 +80,7 @@
 
 * Download Contrail-Docker images 
 
-     IMAGES:  contrail-kubernetes-docker_4.0.2.0-34_redhat7.tgz   (Red Hat Enterprise Linux 7.X)
+     IMAGE: contrail-kubernetes-docker_4.0.2.0-34_redhat7.tgz (Red Hat Enterprise Linux 7.X)
 
      Download from [here](http://10.84.5.120/github-build/R4.0/34/redhat70/ocata/artifacts/contrail-kubernetes-docker_4.0.2.0-34_redhat7.tgz)
 
