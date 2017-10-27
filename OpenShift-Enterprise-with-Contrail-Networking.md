@@ -1,4 +1,6 @@
-# OpenShift Enterprise 3.6 
+# OpenShift Enterprise 3.6
+
+![openshift-contrail-banner](https://github.com/savithruml/openshift-contrail/blob/master/images/openshift-contrail-banner.png)
 
 ## Host Registration
 
