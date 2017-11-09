@@ -115,6 +115,7 @@
               configdb_min_diskgb=10
               vrouter_physical_interface=eno1
               contrail_docker_images_path=/root/docker_images
+              cni_version=v0.5.2
               ...
 
 * Run the ansible-playbook. This will install OpenShift Container Platform with Contrail Networking
